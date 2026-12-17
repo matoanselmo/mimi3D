@@ -12,6 +12,6 @@ This printer has an interesting story. It is a recycling project I took from a d
 * Linear rails on Y axis
 * Custom X gantry on MGN12H Rails (heavily WIP)
 
-![Mimi3D, mid build](mimi.jepg)
+![current progress image](mimi.jepg)
 
 More coming soon™.
